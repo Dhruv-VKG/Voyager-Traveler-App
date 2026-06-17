@@ -1,0 +1,28 @@
+:root {
+  --navy: #0A0F1E;
+  --navy-mid: #111827;
+  --navy-card: #141C2F;
+  --cobalt: #1A6BFF;
+  --cobalt-lt: #4D90FF;
+  --amber: #FFB347;
+  --icy: #F0F4FF;
+  --slate: #8B9CC8;
+  --glass: rgba(255, 255, 255, 0.05);
+  --border: rgba(255, 255, 255, 0.08);
+  --glow: 0 0 40px rgba(26, 107, 255, 0.35);
+  --r: 14px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--navy);
+  color: var(--icy);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6, .font-grotesk {
+  font-family: 'Space Grotesk', sans-serif;
+}
